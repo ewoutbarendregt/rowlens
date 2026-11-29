@@ -6,7 +6,9 @@
   `e2e-30fps.webm` in a new training; ready after 3.3 s, only a `video.process` job (succeeded), no
   `video_auto_boat_line` row, 0 `auto-boat-line` requests; video page opens on the Notes tab, the
   Angles tab shows "Bootlijn tekenen".
-- Not run: local and edge E2E, iPhone WebKit.
+- `scripts/check.sh --keep-going` (full, 946 s): all 32 steps ok, `CHECKS-OK a0335ff`
+  (policy, secrets, web incl. E2E, worker, deploy, edge E2E through Caddy, images).
+- Not run: iPhone WebKit.
 
 ## 2026-11-24 — Local checks replace GitHub Actions (claude/ci/local-checks-no-actions)
 
